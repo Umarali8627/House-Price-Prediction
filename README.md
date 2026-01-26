@@ -1,9 +1,9 @@
-🏠 California House Price Predictor
+## 🏠 California House Price Predictor
 
 This project predicts median house values in California using machine learning regression models.
 It leverages Random Forest, Ridge Regression, and Support Vector Regression (SVR) to analyze real-world housing data, evaluate model performance, and fine-tune predictions.
 
-📌 Project Overview
+## 📌 Project Overview
 
 The project uses the california_housing_test_1.csv dataset to:
 
@@ -17,7 +17,7 @@ Compare model performance using R² score.
 
 Tune the best-performing model for improved accuracy.
 
-📊 Dataset
+## 📊 Dataset
 
 Source: California Housing Dataset (test split).
 Key features:
@@ -42,7 +42,7 @@ Scikit-learn (RandomForestRegressor, Ridge, SVR, train_test_split, metrics)
 
 Matplotlib / Seaborn for data visualization
 
-📈 Workflow
+## 📈 Workflow
 
 Data Loading & Cleaning
 
